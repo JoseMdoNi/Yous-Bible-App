@@ -174,7 +174,7 @@ flowchart LR
   F --> A
 ```
 
-**In numeri:** circa 11.700 righe di TypeScript · 38 modifiche allo schema del database · oltre 400 controlli sui permessi e sulle regole · 105 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
+**In numeri:** circa 11.700 righe di TypeScript · 38 modifiche allo schema del database · oltre 400 controlli sui permessi e sulle regole · 106 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
 
 📐 **[Le decisioni di ingegneria](docs/ingegneria.md)**: i problemi incontrati, le alternative, cosa ho scelto e cosa è costato.
 

@@ -174,7 +174,7 @@ flowchart LR
   F --> A
 ```
 
-**In numbers:** about 11,700 lines of TypeScript · 38 database schema changes · over 400 checks on permissions and rules · 105 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
+**In numbers:** about 11,700 lines of TypeScript · 38 database schema changes · over 400 checks on permissions and rules · 106 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
 
 📐 **[Engineering decisions](docs/engineering.md)**: the problems, the alternatives, what I chose and what it cost.
 
