@@ -57,7 +57,7 @@ The app is about faith and, in personal plans, about topics such as grief, anxie
 
 **Problem.** A group's "day 12" depends on its start date, its pauses and the time zone. And two quick taps on the last day could award two stamps.
 
-**Decision.** Days are always computed in Rome time, minus paused days. The database checks that the day is open and awards the stamp in the same operation as the tick. A uniqueness rule guarantees one stamp per plan.
+**Decision.** Days are always computed in Rome time, minus paused days. The database checks that the day is open and awards the stamp in the same operation as the tick. A uniqueness rule guarantees one stamp per plan, normal or intense. Each run remembers its own version, so nothing changed for people who were already reading.
 
 **Result.** Even with simultaneous requests, or when rereading a finished plan, there is still one stamp.
 
@@ -109,7 +109,7 @@ In the panel, one list of items produces the bottom bar on phones and tablets an
 | Check | What it protects |
 |---|---|
 | **Over 400 database checks** | Permissions of every role, day calculation, stamps, achievements and notifications |
-| **106 code tests** | Readings, Bible texts, accounts, translations, reports and database failures |
+| **110 code tests** | Readings, Bible texts, accounts, translations, reports and database failures |
 | **TypeScript and linting** | Mistakes visible before release |
 | **On-screen checks** | Pages at several widths, with invented people |
 

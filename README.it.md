@@ -56,9 +56,9 @@ Ho ideato il progetto e l'ho guidato dalla prima idea alla pubblicazione: regole
 
 ## I piani
 
-| Creare un piano | I piani in corso | Un tema personale |
-|:---:|:---:|:---:|
-| <img src="docs/images/nuovo-piano.jpg" alt="Creazione di un piano in tre passi" width="250"> | <img src="docs/images/piani.jpg" alt="Elenco dei piani in corso" width="250"> | <img src="docs/images/personali.jpg" alt="Le aree dei piani personali" width="250"> |
+| Creare un piano | Normale o intenso | I piani in corso | Un tema personale |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/images/nuovo-piano.jpg" alt="Primo passo: per chi è il piano" width="250"> | <img src="docs/images/normale-intenso.jpg" alt="Confronto sul calendario tra la versione normale e quella intensa" width="250"> | <img src="docs/images/piani.jpg" alt="Elenco dei piani in corso" width="250"> | <img src="docs/images/personali.jpg" alt="Le aree dei piani personali" width="250"> |
 
 Ci sono **45 piani già pronti per i gruppi**, 35 personali e uno per leggere tutta la Bibbia in un anno.
 
@@ -67,10 +67,12 @@ Ci sono **45 piani già pronti per i gruppi**, 35 personali e uno per leggere tu
 | **Per libri** | Life, gruppo o da soli | 29 percorsi che uniscono libri collegati: Luca e Atti, oppure Daniele e Apocalisse |
 | **A tema** | Life, gruppo o da soli | 16 percorsi: i Vangeli in ordine cronologico, le parabole, la storia di Giuseppe, guidare come Gesù |
 | **Personali** | Da soli, in privato | 35 percorsi in 8 aree: lavoro, emozioni, identità, relazioni, fede e altro |
-| **Annuale** | Da soli | Tutta la Bibbia in 365 giorni |
+| **Annuale** | Life o da soli | Tutta la Bibbia in 365 giorni |
 | **Welcome** | Chi arriva per la prima volta | 5 giorni, con un link e senza account |
 
-Un piano si crea in tre passi: con chi, quale, da quando. **Tutto il Life** lo avvia il leader. **Un gruppo** lo crea chiunque, invitando le persone che vuole, anche con un link. **Da solo** può iniziarlo chiunque in ogni momento. Si possono seguire più piani insieme, e il leader può mettere in pausa quello del Life.
+Un piano si crea in quattro passi: con chi, quale, con che ritmo, da quando. **Tutto il Life** lo avvia il leader. **Un gruppo** lo crea chiunque, invitando le persone che vuole, anche con un link. **Da solo** può iniziarlo chiunque in ogni momento. Si possono seguire più piani insieme, anche con tutto il Life: per esempio l'annuale e un libro. Il leader può mettere in pausa ogni piano del Life.
+
+**Normale o intenso.** Ognuno dei 45 piani ha due versioni. La schermata di scelta le mette a confronto: quanti giorni, quanti minuti al giorno, la data di fine e il calendario. Il Pentateuco, per esempio, dura 90 giorni in versione normale e 50 in quella intensa. Le letture intense sono divise contando le parole, non solo i capitoli, e sono più corte nei libri difficili. Con 18 piani intensi si legge tutta la Bibbia in 298 giorni.
 
 I piani personali toccano temi delicati, quindi sono privati: né il gruppo né il leader vedono quali fai. L'app dice chiaramente che li vedono solo i responsabili della chiesa.
 
@@ -174,7 +176,7 @@ flowchart LR
   F --> A
 ```
 
-**In numeri:** circa 11.700 righe di TypeScript · 38 modifiche allo schema del database · oltre 400 controlli sui permessi e sulle regole · 106 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
+**In numeri:** circa 11.900 righe di TypeScript · 40 modifiche allo schema del database · oltre 400 controlli sui permessi e sulle regole · 110 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
 
 📐 **[Le decisioni di ingegneria](docs/ingegneria.md)**: i problemi incontrati, le alternative, cosa ho scelto e cosa è costato.
 

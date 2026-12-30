@@ -56,9 +56,9 @@ I came up with the project and led it from the first idea to release: product ru
 
 ## Plans
 
-| Creating a plan | Current plans | A personal topic |
-|:---:|:---:|:---:|
-| <img src="docs/images/nuovo-piano.jpg" alt="Creating a plan in three steps" width="250"> | <img src="docs/images/piani.jpg" alt="List of current plans" width="250"> | <img src="docs/images/personali.jpg" alt="Personal plan areas" width="250"> |
+| Creating a plan | Normal or intense | Current plans | A personal topic |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/images/nuovo-piano.jpg" alt="First step: who the plan is for" width="250"> | <img src="docs/images/normale-intenso.jpg" alt="Normal and intense versions compared on a calendar" width="250"> | <img src="docs/images/piani.jpg" alt="List of current plans" width="250"> | <img src="docs/images/personali.jpg" alt="Personal plan areas" width="250"> |
 
 There are **45 ready-made group plans**, 35 personal ones and one that covers the whole Bible in a year.
 
@@ -67,10 +67,12 @@ There are **45 ready-made group plans**, 35 personal ones and one that covers th
 | **By book** | Life, group or alone | 29 journeys joining related books: Luke and Acts, or Daniel and Revelation |
 | **By theme** | Life, group or alone | 16 journeys: the Gospels in chronological order, the parables, the story of Joseph, leading like Jesus |
 | **Personal** | Alone, in private | 35 journeys in 8 areas: work, emotions, identity, relationships, faith and more |
-| **Yearly** | Alone | The whole Bible in 365 days |
+| **Yearly** | Life or alone | The whole Bible in 365 days |
 | **Welcome** | First-time visitors | 5 days, through a link and without an account |
 
-Creating a plan takes three steps: with whom, which one, starting when. **The whole Life** is started by its leader. **A group** can be created by anyone, inviting whoever they like, also with a link. **Alone** is open to everyone at any time. You can follow several plans at once, and the leader can pause the Life's plan.
+Creating a plan takes four steps: with whom, which one, at what pace, starting when. **The whole Life** is started by its leader. **A group** can be created by anyone, inviting whoever they like, also with a link. **Alone** is open to everyone at any time. You can follow several plans at once, even as a whole Life: the yearly plan and a book, for example. The leader can pause any of the Life's plans.
+
+**Normal or intense.** Each of the 45 plans comes in two versions. The choice screen compares them: how many days, how many minutes a day, the end date and the calendar. The Pentateuch, for example, takes 90 days in the normal version and 50 in the intense one. Intense readings are split by counting words, not just chapters, and are shorter in harder books. With 18 intense plans you read the whole Bible in 298 days.
 
 Personal plans touch sensitive topics, so they are private: neither the group nor the leader sees which ones you follow. The app states clearly that only the church's supervisors can.
 
@@ -174,7 +176,7 @@ flowchart LR
   F --> A
 ```
 
-**In numbers:** about 11,700 lines of TypeScript · 38 database schema changes · over 400 checks on permissions and rules · 106 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
+**In numbers:** about 11,900 lines of TypeScript · 40 database schema changes · over 400 checks on permissions and rules · 110 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
 
 📐 **[Engineering decisions](docs/engineering.md)**: the problems, the alternatives, what I chose and what it cost.
 

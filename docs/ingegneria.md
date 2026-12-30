@@ -57,7 +57,7 @@ L'app riguarda la fede e, nei piani personali, argomenti come lutto, ansia o dip
 
 **Problema.** Il "giorno 12" di un gruppo dipende da quando è partito, dalle pause e dal fuso orario. E due tocchi veloci sull'ultimo giorno potevano dare due timbri.
 
-**Scelta.** Il giorno si calcola sempre con l'orario di Roma, togliendo i giorni di pausa. È il database a controllare che il giorno sia aperto e a dare il timbro, nella stessa operazione della spunta. Una regola di unicità garantisce un solo timbro per ogni piano.
+**Scelta.** Il giorno si calcola sempre con l'orario di Roma, togliendo i giorni di pausa. È il database a controllare che il giorno sia aperto e a dare il timbro, nella stessa operazione della spunta. Una regola di unicità garantisce un solo timbro per ogni piano, in versione normale o intensa. Ogni avvio ricorda la sua versione, così chi stava già leggendo non ha visto cambiare nulla.
 
 **Risultato.** Anche con richieste arrivate insieme, o rileggendo un piano già finito, il timbro resta uno.
 
@@ -109,7 +109,7 @@ Nel pannello lo stesso elenco di voci crea la barra in basso su telefono e table
 | Controllo | Cosa protegge |
 |---|---|
 | **Oltre 400 controlli sul database** | Permessi di ogni ruolo, calcolo dei giorni, timbri, obiettivi e notifiche |
-| **106 test sul codice** | Letture, testi biblici, account, traduzioni, report e guasti del database |
+| **110 test sul codice** | Letture, testi biblici, account, traduzioni, report e guasti del database |
 | **TypeScript e controllo dello stile** | Errori visibili prima di pubblicare |
 | **Prove su schermo** | Le pagine a più larghezze, con persone inventate |
 
