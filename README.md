@@ -72,7 +72,7 @@ There are **45 ready-made group plans**, 35 personal ones and one that covers th
 
 Creating a plan takes four steps: with whom, which one, at what pace, starting when. You always choose the start day, even for a plan on your own: today or later. **The whole Life** is started by its leader. **A group** can be created by anyone, inviting whoever they like, also with a link. **Alone** is open to everyone at any time. You can follow several plans at once, even as a whole Life: the yearly plan and a book, for example. The leader can pause any of the Life's plans.
 
-**Normal or intense.** Each of the 45 plans comes in two versions. The choice screen compares them: how many days, how many minutes a day, the end date and the calendar. The Pentateuch, for example, takes 90 days in the normal version and 50 in the intense one. With 18 intense plans you read the whole Bible in 298 days.
+**Normal or intense.** Each of the 45 plans comes in two versions. The choice screen compares them: how many days, how many chapters and minutes a day, the end date and the calendar. The Pentateuch, for example, takes 90 days in the normal version and 50 in the intense one. With 18 intense plans you read the whole Bible in 298 days.
 
 Personal plans touch sensitive topics, so they are private: neither the group nor the leader sees which ones you follow. The app states clearly that only the church's supervisors can.
 
@@ -176,7 +176,7 @@ flowchart LR
   F --> A
 ```
 
-**In numbers:** about 11,900 lines of TypeScript · 42 database schema changes · over 400 checks on permissions and rules · 110 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
+**In numbers:** about 11,900 lines of TypeScript · 42 database schema changes · over 400 checks on permissions and rules · 111 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
 
 📐 **[Engineering decisions](docs/engineering.md)**: the problems, the alternatives, what I chose and what it cost.
 
