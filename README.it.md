@@ -115,6 +115,10 @@ Ogni piano finito dà un **timbro** disegnato per quel percorso. Ci sono poi **1
 
 I piani personali compaiono solo come numero: quali siano non si vede.
 
+Obiettivi e timbri sbloccano anche i pezzi per vestire il proprio **Lo Yous**: 67 forme, 63 colori e 83 accessori.
+
+<img src="docs/images/lo-yous.jpg" alt="Lo Yous con forme, colori e accessori diversi" width="100%">
+
 ## Tablet e computer
 
 Non è la versione del telefono allargata. Su tablet il testo e il pannello di studio stanno affiancati; su computer il menu passa a sinistra e le pagine usano due colonne.
@@ -176,7 +180,7 @@ flowchart LR
   F --> A
 ```
 
-**In numeri:** circa 11.900 righe di TypeScript · 42 modifiche allo schema del database · oltre 400 controlli sui permessi e sulle regole · 111 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
+**In numeri:** circa 11.900 righe di TypeScript · 43 modifiche allo schema del database · oltre 400 controlli sui permessi e sulle regole · 113 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
 
 📐 **[Le decisioni di ingegneria](docs/ingegneria.md)**: i problemi incontrati, le alternative, cosa ho scelto e cosa è costato.
 

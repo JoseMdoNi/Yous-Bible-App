@@ -115,6 +115,10 @@ Every finished plan earns a **stamp** drawn for that journey. There are also **1
 
 Personal plans appear only as a number: which ones they were is never shown.
 
+Achievements and stamps also unlock pieces to dress up your own **Lo Yous**: 67 shapes, 63 colours and 83 accessories.
+
+<img src="docs/images/lo-yous.jpg" alt="Lo Yous with different shapes, colours and accessories" width="100%">
+
 ## Tablet and desktop
 
 It is not a stretched phone screen. On tablets the text and the study panel sit side by side; on desktop the menu moves to the left and pages use two columns.
@@ -176,7 +180,7 @@ flowchart LR
   F --> A
 ```
 
-**In numbers:** about 11,900 lines of TypeScript · 42 database schema changes · over 400 checks on permissions and rules · 111 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
+**In numbers:** about 11,900 lines of TypeScript · 43 database schema changes · over 400 checks on permissions and rules · 113 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
 
 📐 **[Engineering decisions](docs/engineering.md)**: the problems, the alternatives, what I chose and what it cost.
 
