@@ -17,57 +17,168 @@
 
 # YOUS Bible App
 
-L'app con cui i giovani di **YOUS Milano**, una chiesa di Milano, leggono la Bibbia ogni giorno insieme al proprio gruppo. Si sceglie un piano, si legge, ci si scambia un pensiero e si riempie un passaporto di timbri. È online e usata da persone vere.
+L'app con cui i giovani di **YOUS Milano**, una chiesa di Milano, leggono la Bibbia ogni giorno insieme al proprio gruppo. È online e la usano persone vere.
 
-> Questa è la **vetrina** del progetto: immagini, scelte tecniche e qualche estratto di codice. Il codice completo è privato, perché l'app è in uso.
+> Questa è la **vetrina** del progetto: visione, funzioni, scelte tecniche ed estratti di codice. Il codice completo è privato, perché l'app è in uso.
+
+**In questa pagina:** [La visione](#la-visione) · [Il mio ruolo](#il-mio-ruolo) · [Leggere ogni giorno](#leggere-ogni-giorno) · [I piani](#i-piani) · [Studiare la Bibbia](#studiare-la-bibbia) · [Il passaporto](#il-passaporto) · [Tablet e computer](#tablet-e-computer) · [Chi guida](#chi-guida-ruoli-e-pannello) · [La tecnica](#la-tecnica)
+
+## La visione
+
+Leggere la Bibbia da soli è difficile: si parte con entusiasmo e dopo due settimane si smette. In un gruppo invece qualcuno ti aspetta, ti chiede cosa ne pensi e si accorge se manchi.
+
+**L'obiettivo** è che ogni ragazzo apra la Bibbia ogni giorno, capisca quello che legge e ne parli con il suo gruppo. In YOUS i gruppi si chiamano **Life**, e l'app è costruita intorno a loro.
+
+Da qui vengono quattro idee che guidano ogni scelta:
+
+1. **Insieme.** Il gruppo legge lo stesso brano nello stesso giorno.
+2. **Un passo al giorno.** Appena apri l'app vedi una cosa sola: la lettura di oggi, con i minuti che servono.
+3. **Chi resta indietro si incoraggia.** Si può sempre recuperare, il timbro si prende anche in ritardo e nessun obiettivo premia chi salta.
+4. **Capire, non solo spuntare.** Contesto, domande e testo originale stanno accanto al brano.
+
+A tenere compagnia c'è **Lo Yous**, un personaggio che cambia umore: legge con te, festeggia i traguardi e si preoccupa se sparisci.
 
 ## Il mio ruolo
 
-Ho ideato il progetto e l'ho guidato dalla prima idea alla pubblicazione: regole del prodotto, direzione grafica, contenuti, prove, lancio e miglioramenti dopo il lancio.
+Ho ideato il progetto e l'ho guidato dalla prima idea alla pubblicazione: regole del prodotto, direzione grafica, contenuti, prove, lancio e miglioramenti dopo il lancio, ascoltando chi la usa.
 
-## Come si vede
+## Leggere ogni giorno
 
-| Oggi | La lettura del giorno | La Bibbia |
+| Oggi | La lettura con i commenti | Un versetto |
 |:---:|:---:|:---:|
-| <img src="docs/images/oggi.jpg" alt="Pagina Oggi" width="250"> | <img src="docs/images/giorno.jpg" alt="Lettura del giorno con i commenti" width="250"> | <img src="docs/images/bibbia.jpg" alt="Lettore della Bibbia" width="250"> |
-| **Il passaporto** | **I piani** | **Il pannello** |
-| <img src="docs/images/passaporto.jpg" alt="Passaporto con i timbri" width="250"> | <img src="docs/images/piani.jpg" alt="Piani in corso" width="250"> | <img src="docs/images/pannello.jpg" alt="Pannello dei leader" width="250"> |
+| <img src="docs/images/oggi.jpg" alt="Pagina Oggi con la lettura del giorno" width="250"> | <img src="docs/images/giorno.jpg" alt="Lettura del giorno con i commenti del gruppo" width="250"> | <img src="docs/images/versetto.jpg" alt="Strumenti su un versetto: colori, nota, salva, copia, confronta" width="250"> |
 
-Su computer:
+- **Oggi** mostra la lettura del giorno, il tempo che serve e i giorni di fila.
+- Sotto ogni lettura si scrive un **commento**, si risponde e si reagisce con "Amen". Nei piani del Life lo vede solo il gruppo.
+- Su ogni versetto si può **colorare, scrivere una nota, salvare, copiare o confrontare**. Note e colori li vede solo chi li scrive.
+- I **promemoria** arrivano all'ora scelta: al massimo tre al giorno e mai di notte.
+- L'app è in **italiano e inglese**.
 
-<img src="docs/images/lettore.jpg" alt="Lettore su computer con la panoramica del libro" width="100%">
+## I piani
 
-<sub>Persone e gruppi nelle immagini sono inventati. Testo biblico: Riveduta 1927.</sub>
+| Creare un piano | I piani in corso | Un tema personale |
+|:---:|:---:|:---:|
+| <img src="docs/images/nuovo-piano.jpg" alt="Creazione di un piano in tre passi" width="250"> | <img src="docs/images/piani.jpg" alt="Elenco dei piani in corso" width="250"> | <img src="docs/images/personali.jpg" alt="Le aree dei piani personali" width="250"> |
 
-## Cosa sa fare
+Ci sono **45 piani già pronti per i gruppi**, 35 personali e uno per leggere tutta la Bibbia in un anno.
 
-| | |
-|---|---|
-| **Piani di lettura** | Con tutto il gruppo, in due o da soli |
-| **Bibbia intera** | In italiano e in inglese, con confronto tra versioni, note, sottolineature e testo originale |
-| **Studio** | Panoramica di ogni libro e schema dei capitoli |
-| **Commenti** | Pensieri e risposte sotto la lettura, con segnalazioni e moderazione |
-| **Passaporto** | Un timbro per ogni piano finito e 100 obiettivi |
-| **Notifiche** | Promemoria all'ora scelta, mai di notte |
-| **Pannello** | Persone, gruppi e report, con permessi diversi per leader, supervisori e admin |
+| Piano | Per chi | Com'è fatto |
+|---|---|---|
+| **Per libri** | Life, gruppo o da soli | 29 percorsi che uniscono libri collegati: Luca e Atti, oppure Daniele e Apocalisse |
+| **A tema** | Life, gruppo o da soli | 16 percorsi: i Vangeli in ordine cronologico, le parabole, la storia di Giuseppe, guidare come Gesù |
+| **Personali** | Da soli, in privato | 35 percorsi in 8 aree: lavoro, emozioni, identità, relazioni, fede e altro |
+| **Annuale** | Da soli | Tutta la Bibbia in 365 giorni |
+| **Welcome** | Chi arriva per la prima volta | 5 giorni, con un link e senza account |
 
-## Com'è fatta
+Un piano si crea in tre passi: con chi, quale, da quando. **Tutto il Life** lo avvia il leader. **Un gruppo** lo crea chiunque, invitando le persone che vuole, anche con un link. **Da solo** può iniziarlo chiunque in ogni momento. Si possono seguire più piani insieme, e il leader può mettere in pausa quello del Life.
+
+I piani personali toccano temi delicati, quindi sono privati: né il gruppo né il leader vedono quali fai. L'app dice chiaramente che li vedono solo i responsabili della chiesa.
+
+## Studiare la Bibbia
+
+**Due versioni affiancate**, un versetto per riga:
+
+<img src="docs/images/due-versioni.jpg" alt="Due versioni della Bibbia affiancate" width="100%">
+
+**Greco, ebraico e aramaico**: ogni parola del versetto accanto all'originale, con la pronuncia e il significato in quel punto.
+
+<img src="docs/images/greco.jpg" alt="Giovanni 1 con il testo greco parola per parola" width="100%">
+
+<table><tr><td width="38%"><img src="docs/images/panoramica.jpg" alt="Panoramica del libro e domande per la lettura" width="100%"></td><td valign="top">
+
+**La panoramica del libro** risponde a quattro domande, per tutti i 66 libri:
+
+- **Chi** l'ha scritto e a chi
+- **Cosa** racconta, con i capitoli
+- **Dove** succede, e dove si trovano oggi quei luoghi
+- **Quando** è stato scritto
+
+**Mentre leggi** propone cinque domande:
+
+1. Qual è il tema principale?
+2. Qual è il contesto?
+3. Che cosa dice di Dio?
+4. Che cosa dice delle persone e di me?
+5. Che cosa posso mettere in pratica già da oggi?
+
+Ci sono anche lo **schema di ogni capitolo** e i **libri consigliati** per approfondire.
+
+</td></tr></table>
+
+## Il passaporto
+
+Ogni piano finito dà un **timbro** disegnato per quel percorso. Ci sono poi **100 obiettivi nascosti**: si vede solo la sagoma, e la regola si scopre quando si sblocca.
+
+<img src="docs/images/passaporto-computer.jpg" alt="Timbri e obiettivi nel passaporto" width="100%">
+
+I piani personali compaiono solo come numero: quali siano non si vede.
+
+## Tablet e computer
+
+Non è la versione del telefono allargata. Su tablet il testo e il pannello di studio stanno affiancati; su computer il menu passa a sinistra e le pagine usano due colonne.
+
+| Tablet: leggere con l'ebraico accanto | Tablet: il pannello dei gruppi |
+|:---:|:---:|
+| <img src="docs/images/tablet-ebraico.jpg" alt="Genesi 1 su tablet con il testo ebraico" width="100%"> | <img src="docs/images/tablet-pannello.jpg" alt="I gruppi nel pannello su tablet" width="100%"> |
+
+<img src="docs/images/computer-oggi.jpg" alt="Pagina Oggi su computer" width="100%">
+
+## Chi guida: ruoli e pannello
+
+| | Membro | Leader | Supervisore | Admin |
+|---|:---:|:---:|:---:|:---:|
+| Leggere, commentare, creare piani di gruppo o da solo | ✓ | ✓ | ✓ | ✓ |
+| Avviare e mettere in pausa il piano del Life | | ✓ | ✓ | ✓ |
+| Vedere chi è rimasto indietro | | nel suo Life | in tutti | in tutti |
+| Creare account | | nel suo Life | ✓ | ✓ |
+| Gestire persone, Life, segnalazioni e nuovi arrivati | | | ✓ | ✓ |
+| Report dell'anno | | | ✓ | ✓ |
+| Nominare admin e azzerare i dati di un Life | | | | ✓ |
+
+Una persona può essere **membro di un Life e leader di un altro**: i poteri valgono solo nel gruppo che guida.
+
+**Inizio.** Prima le cose da fare, poi le azioni più usate e l'andamento della lettura.
+
+<img src="docs/images/pannello-inizio.jpg" alt="Pagina iniziale del pannello" width="100%">
+
+**Persone.** Ricerca immediata e uno stato per capire chi legge, chi rallenta e chi si è fermato. Serve a sapere chi chiamare, non a fare classifiche.
+
+<img src="docs/images/pannello-persone.jpg" alt="Elenco delle persone con il loro stato" width="100%">
+
+**La scheda di una persona.** Piani, timbri, ruolo, Life e password dimenticata in un posto solo.
+
+<img src="docs/images/pannello-persona.jpg" alt="Scheda di una persona" width="100%">
+
+**Report dell'anno.** Solo numeri d'insieme, mai nomi, con le slide già pronte da scaricare e proiettare.
+
+<img src="docs/images/pannello-report.jpg" alt="Report dell anno con le slide" width="100%">
+
+## La tecnica
+
+| Tecnologia | A cosa serve | Perché questa |
+|---|---|---|
+| **Next.js 16 e React 19** | Pagine e server | Un solo progetto per interfaccia e logica |
+| **TypeScript** | Tutto il codice | Molti errori si vedono prima di pubblicare |
+| **Supabase (Postgres)** | Dati e accessi | Dati collegati tra loro e permessi scritti nel database |
+| **Tailwind 4** | Grafica | Stile coerente con poco codice |
+| **PWA** | Installazione e notifiche | Si apre da un link, senza passare dagli store |
+| **Vercel** | Pubblicazione | Ogni modifica va online da sola |
 
 ```mermaid
 flowchart LR
-  A["Telefono o computer<br/>PWA"] --> B["Next.js<br/>server su Vercel"]
+  A["Telefono, tablet, computer<br/>PWA"] --> B["Next.js<br/>server su Vercel"]
   B --> C[("Postgres<br/>Supabase")]
   C --> D["Permessi riga per riga"]
-  B --> E["Notifiche push"]
+  E["Orologio nel database<br/>ogni 15 minuti"] --> B
+  B --> F["Notifiche push"]
+  F --> A
 ```
 
-- **Permessi nel database.** Ogni tabella ha regole riga per riga: anche se una pagina sbagliasse, il database non darebbe i dati di un altro.
-- **Dati al minimo.** Niente email per entrare. Note e sottolineature le vede solo chi le scrive, nemmeno l'admin.
-- **Se qualcosa si ferma.** Quando il database non risponde, l'app smette di aspettare dopo 8 secondi e mostra "Riprova" senza far uscire nessuno.
-- **Prove automatiche.** Più di 400 controlli sulle regole del database e più di 100 test sul codice.
-- **Niente store.** Si apre dal browser e si aggiunge alla schermata Home.
+**In numeri:** circa 11.700 righe di TypeScript · 38 modifiche allo schema del database · oltre 400 controlli sui permessi e sulle regole · 105 test sul codice · 443.000 parole greche, ebraiche e aramaiche consultabili.
 
-## Estratti di codice
+📐 **[Le decisioni di ingegneria](docs/ingegneria.md)**: i problemi incontrati, le alternative, cosa ho scelto e cosa è costato.
+
+### Estratti di codice
 
 | File | Cosa mostra |
 |---|---|
@@ -79,7 +190,8 @@ flowchart LR
 
 Sono estratti da leggere: da soli non fanno partire l'app.
 
-## Diritti
+## Fonti e diritti
 
-Tutti i diritti riservati: si può guardare, non riutilizzare. Vedi [LICENSE](LICENSE).
-Nome e logo YOUS appartengono a YOUS Milano.
+Persone e gruppi nelle immagini sono inventati. Testi biblici: Riveduta 1927 e Berean Standard Bible, di pubblico dominio. Testi originali: [STEP Bible](https://www.stepbible.org), Tyndale House, CC BY 4.0.
+
+Tutti i diritti riservati: si può guardare, non riutilizzare. Vedi [LICENSE](LICENSE). Nome e logo YOUS appartengono a YOUS Milano.

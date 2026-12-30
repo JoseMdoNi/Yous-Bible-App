@@ -17,69 +17,181 @@
 
 # YOUS Bible App
 
-The app young people at **YOUS Milano**, a church in Milan, use to read the Bible every day with their small group. Pick a plan, read, share a thought and fill a passport with stamps. It is live and used by real people.
+The app young people at **YOUS Milano**, a church in Milan, use to read the Bible every day with their small group. It is live and used by real people.
 
-> This is the project **showcase**: screenshots, technical choices and a few code excerpts. The full source is private because the app is in use.
+> This is the project's **showcase**: vision, features, engineering decisions and code excerpts. The full code is private because the app is in use.
+
+**On this page:** [Vision](#vision) · [My role](#my-role) · [Reading every day](#reading-every-day) · [Plans](#plans) · [Studying the Bible](#studying-the-bible) · [The passport](#the-passport) · [Tablet and desktop](#tablet-and-desktop) · [Leading](#leading-roles-and-panel) · [Technology](#technology)
+
+## Vision
+
+Reading the Bible alone is hard: you start with enthusiasm and stop after two weeks. In a group, someone is waiting for you, asks what you think and notices when you are missing.
+
+**The goal** is for every young person to open the Bible each day, understand what they read and talk about it with their group. At YOUS these groups are called **Life**, and the app is built around them.
+
+Four ideas follow from that and guide every choice:
+
+1. **Together.** The group reads the same passage on the same day.
+2. **One step a day.** Open the app and you see one thing: today's reading and how many minutes it takes.
+3. **Encourage whoever falls behind.** You can always catch up, late readers still earn the stamp, and no achievement rewards skipping.
+4. **Understand, don't just tick.** Context, questions and the original text sit next to the passage.
+
+Keeping you company is **Lo Yous**, a character whose mood changes: it reads with you, celebrates milestones and worries when you disappear.
 
 ## My role
 
-I conceived the project and led it from the first idea to launch: product rules, design direction, content, testing, release and improvements after launch.
+I came up with the project and led it from the first idea to release: product rules, visual direction, content, testing, launch and the improvements that followed, listening to the people who use it.
 
-## Screenshots
+## Reading every day
 
-| Today | Daily reading | Bible reader |
+| Today | The reading and its comments | A verse |
 |:---:|:---:|:---:|
-| <img src="docs/images/oggi.jpg" alt="Today page" width="250"> | <img src="docs/images/giorno.jpg" alt="Daily reading with comments" width="250"> | <img src="docs/images/bibbia.jpg" alt="Bible reader" width="250"> |
-| **Passport** | **Plans** | **Leader panel** |
-| <img src="docs/images/passaporto.jpg" alt="Passport with stamps" width="250"> | <img src="docs/images/piani.jpg" alt="Current plans" width="250"> | <img src="docs/images/pannello.jpg" alt="Leader panel" width="250"> |
+| <img src="docs/images/oggi.jpg" alt="Today page with the daily reading" width="250"> | <img src="docs/images/giorno.jpg" alt="Daily reading with group comments" width="250"> | <img src="docs/images/versetto.jpg" alt="Verse tools: colours, note, save, copy, compare" width="250"> |
 
-On desktop:
+- **Today** shows the daily reading, the time it takes and your streak.
+- Under each reading people **comment**, reply and react with "Amen". In a Life plan, only the group sees it.
+- Any verse can be **highlighted, annotated, saved, copied or compared**. Notes and highlights are visible only to their author.
+- **Reminders** arrive at the time you choose: at most three a day, never at night.
+- The app is in **Italian and English**.
 
-<img src="docs/images/lettore.jpg" alt="Desktop reader with the book overview" width="100%">
+## Plans
 
-<sub>People and groups in the screenshots are made up. Bible text: Riveduta 1927. The app is available in Italian and English.</sub>
+| Creating a plan | Current plans | A personal topic |
+|:---:|:---:|:---:|
+| <img src="docs/images/nuovo-piano.jpg" alt="Creating a plan in three steps" width="250"> | <img src="docs/images/piani.jpg" alt="List of current plans" width="250"> | <img src="docs/images/personali.jpg" alt="Personal plan areas" width="250"> |
 
-## Features
+There are **45 ready-made group plans**, 35 personal ones and one that covers the whole Bible in a year.
 
-| | |
-|---|---|
-| **Reading plans** | With the whole group, in pairs or alone |
-| **Full Bible** | Italian and English, side-by-side versions, notes, highlights and original languages |
-| **Study** | An overview of every book and an outline of its chapters |
-| **Comments** | Thoughts and replies under each reading, with reporting and moderation |
-| **Passport** | One stamp per finished plan and 100 achievements |
-| **Notifications** | Reminders at the time you choose, never at night |
-| **Panel** | People, groups and reports, with separate permissions for leaders, supervisors and admins |
+| Plan | For whom | What it is |
+|---|---|---|
+| **By book** | Life, group or alone | 29 journeys joining related books: Luke and Acts, or Daniel and Revelation |
+| **By theme** | Life, group or alone | 16 journeys: the Gospels in chronological order, the parables, the story of Joseph, leading like Jesus |
+| **Personal** | Alone, in private | 35 journeys in 8 areas: work, emotions, identity, relationships, faith and more |
+| **Yearly** | Alone | The whole Bible in 365 days |
+| **Welcome** | First-time visitors | 5 days, through a link and without an account |
 
-## How it works
+Creating a plan takes three steps: with whom, which one, starting when. **The whole Life** is started by its leader. **A group** can be created by anyone, inviting whoever they like, also with a link. **Alone** is open to everyone at any time. You can follow several plans at once, and the leader can pause the Life's plan.
+
+Personal plans touch sensitive topics, so they are private: neither the group nor the leader sees which ones you follow. The app states clearly that only the church's supervisors can.
+
+## Studying the Bible
+
+**Two versions side by side**, one verse per row:
+
+<img src="docs/images/due-versioni.jpg" alt="Two Bible versions side by side" width="100%">
+
+**Greek, Hebrew and Aramaic**: each word of the verse next to the original, with its pronunciation and its meaning in that place.
+
+<img src="docs/images/greco.jpg" alt="John 1 with the Greek text word by word" width="100%">
+
+<table><tr><td width="38%"><img src="docs/images/panoramica.jpg" alt="Book overview and reading questions" width="100%"></td><td valign="top">
+
+**The book overview** answers four questions for all 66 books:
+
+- **Who** wrote it, and to whom
+- **What** it tells, with chapter references
+- **Where** it happens, and where those places are today
+- **When** it was written
+
+**While you read** offers five questions:
+
+1. What is the main theme?
+2. What is the context?
+3. What does it say about God?
+4. What does it say about people and about me?
+5. What can I put into practice today?
+
+There is also an **outline of every chapter** and **recommended books** to go deeper.
+
+</td></tr></table>
+
+## The passport
+
+Every finished plan earns a **stamp** drawn for that journey. There are also **100 hidden achievements**: you only see the silhouette, and the rule is revealed when you unlock it.
+
+<img src="docs/images/passaporto-computer.jpg" alt="Stamps and achievements in the passport" width="100%">
+
+Personal plans appear only as a number: which ones they were is never shown.
+
+## Tablet and desktop
+
+It is not a stretched phone screen. On tablets the text and the study panel sit side by side; on desktop the menu moves to the left and pages use two columns.
+
+| Tablet: reading next to the Hebrew | Tablet: groups in the panel |
+|:---:|:---:|
+| <img src="docs/images/tablet-ebraico.jpg" alt="Genesis 1 on a tablet with the Hebrew text" width="100%"> | <img src="docs/images/tablet-pannello.jpg" alt="Groups in the panel on a tablet" width="100%"> |
+
+<img src="docs/images/computer-oggi.jpg" alt="Today page on desktop" width="100%">
+
+## Leading: roles and panel
+
+| | Member | Leader | Supervisor | Admin |
+|---|:---:|:---:|:---:|:---:|
+| Read, comment, create group or solo plans | ✓ | ✓ | ✓ | ✓ |
+| Start and pause the Life's plan | | ✓ | ✓ | ✓ |
+| See who has fallen behind | | own Life | all | all |
+| Create accounts | | own Life | ✓ | ✓ |
+| Manage people, groups, reports and newcomers | | | ✓ | ✓ |
+| Yearly report | | | ✓ | ✓ |
+| Appoint admins and reset a Life's data | | | | ✓ |
+
+Someone can be a **member of one Life and the leader of another**: their powers apply only in the group they lead.
+
+**Home.** First what needs doing, then the most common actions and how reading is going.
+
+<img src="docs/images/pannello-inizio.jpg" alt="Panel home page" width="100%">
+
+**People.** Instant search and a status showing who is reading, slowing down or has stopped. It is there to know whom to call, not to rank anyone.
+
+<img src="docs/images/pannello-persone.jpg" alt="List of people with their status" width="100%">
+
+**A person's page.** Plans, stamps, role, groups and forgotten password in one place.
+
+<img src="docs/images/pannello-persona.jpg" alt="A person page" width="100%">
+
+**Yearly report.** Aggregate numbers only, never names, with slides ready to download and project.
+
+<img src="docs/images/pannello-report.jpg" alt="Yearly report with slides" width="100%">
+
+## Technology
+
+| Technology | Used for | Why this one |
+|---|---|---|
+| **Next.js 16 and React 19** | Pages and server | One project for interface and logic |
+| **TypeScript** | All the code | Many mistakes surface before release |
+| **Supabase (Postgres)** | Data and sign-in | Relational data, with permissions written in the database |
+| **Tailwind 4** | Styling | Consistent look with little code |
+| **PWA** | Install and notifications | Opens from a link, no app stores |
+| **Vercel** | Hosting | Every change goes live by itself |
 
 ```mermaid
 flowchart LR
-  A["Phone or computer<br/>PWA"] --> B["Next.js<br/>server on Vercel"]
+  A["Phone, tablet, desktop<br/>PWA"] --> B["Next.js<br/>server on Vercel"]
   B --> C[("Postgres<br/>Supabase")]
-  C --> D["Row level security"]
-  B --> E["Push notifications"]
+  C --> D["Row-level permissions"]
+  E["Database scheduler<br/>every 15 minutes"] --> B
+  B --> F["Push notifications"]
+  F --> A
 ```
 
-- **Permissions live in the database.** Every table has row level rules: even if a page got it wrong, the database would not hand over someone else's data.
-- **Minimal data.** No email needed to sign in. Notes and highlights are visible only to their author, not even to admins.
-- **Graceful failure.** If the database does not answer, the app stops waiting after 8 seconds and offers a retry without signing anyone out.
-- **Automated checks.** Over 400 checks on database rules and over 100 code tests.
-- **No app store.** It opens in the browser and can be added to the Home screen.
+**In numbers:** about 11,700 lines of TypeScript · 38 database schema changes · over 400 checks on permissions and rules · 105 code tests · 443,000 Greek, Hebrew and Aramaic words to explore.
 
-## Code excerpts
+📐 **[Engineering decisions](docs/engineering.md)**: the problems, the alternatives, what I chose and what it cost.
+
+### Code excerpts
 
 | File | What it shows |
 |---|---|
-| [`verse-marks.sql`](code/verse-marks.sql) | Personal notes table with its permissions |
-| [`verse-marks.test.sql`](code/verse-marks.test.sql) | Tests proving nobody else can read them |
+| [`verse-marks.sql`](code/verse-marks.sql) | The personal notes table and its permissions |
+| [`verse-marks.test.sql`](code/verse-marks.test.sql) | The checks proving nobody else can read them |
 | [`timeout.ts`](code/timeout.ts) | A time limit on every request |
-| [`in-blocks.ts`](code/in-blocks.ts) | Paged reads beyond the 1000-row limit |
+| [`in-blocks.ts`](code/in-blocks.ts) | Reading in blocks past the 1000-row limit |
 | [`in-blocks.test.ts`](code/in-blocks.test.ts) | Tests for the file above |
 
-They are here to be read: they do not run the app on their own. Comments are in Italian.
+These are excerpts to read: they do not run the app on their own.
 
-## Rights
+## Sources and rights
 
-All rights reserved: feel free to look, please do not reuse. See [LICENSE](LICENSE).
-The YOUS name and logo belong to YOUS Milano.
+People and groups in the images are invented. Bible texts: Riveduta 1927 and Berean Standard Bible, both public domain. Original texts: [STEP Bible](https://www.stepbible.org), Tyndale House, CC BY 4.0.
+
+All rights reserved: you may look, not reuse. See [LICENSE](LICENSE). The YOUS name and logo belong to YOUS Milano.
