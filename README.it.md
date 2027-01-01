@@ -198,6 +198,6 @@ Sono estratti da leggere: da soli non fanno partire l'app.
 
 ## Fonti e diritti
 
-Persone e gruppi nelle immagini sono inventati. Testi biblici: Riveduta 1927 e Berean Standard Bible, di pubblico dominio. Testi originali: [STEP Bible](https://www.stepbible.org), Tyndale House, CC BY 4.0.
+Persone e gruppi nelle immagini sono inventati. Testi biblici: Bibbia della libertà italiana, Riveduta 1927 e Berean Standard Bible, di pubblico dominio. Testi originali: [STEP Bible](https://www.stepbible.org), Tyndale House, CC BY 4.0.
 
 Tutti i diritti riservati: si può guardare, non riutilizzare. Vedi [LICENSE](LICENSE). Nome e logo YOUS appartengono a YOUS Milano.

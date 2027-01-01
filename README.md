@@ -198,6 +198,6 @@ These are excerpts to read: they do not run the app on their own.
 
 ## Sources and rights
 
-People and groups in the images are invented. Bible texts: Riveduta 1927 and Berean Standard Bible, both public domain. Original texts: [STEP Bible](https://www.stepbible.org), Tyndale House, CC BY 4.0.
+People and groups in the images are invented. Bible texts: Bibbia della libertà italiana, Riveduta 1927 and Berean Standard Bible, all public domain. Original texts: [STEP Bible](https://www.stepbible.org), Tyndale House, CC BY 4.0.
 
 All rights reserved: you may look, not reuse. See [LICENSE](LICENSE). The YOUS name and logo belong to YOUS Milano.
